@@ -1,7 +1,7 @@
 # <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJueGZ3bmZ3bmZ3bmZ3bmZ3bmZ3bmZ3bmZ3bmZ3bmZ3JmVwPXYxX2ludGVybmFsX2dpZl9ieV9iZCZjdD1n/qgQUggAC3Pfv687qPC/giphy.gif" width="30px"> Hola, soy Oscar David Bocanegra
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=AI+Engineer+%7C+ML+Engineer;Data+Scientist+%7C+Backend+Python;Cloud+Architect+(GCP+%2F+AWS);End-to-End+AI+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=AI+Engineer+%7C+ML+Engineer;Data+Scientist+%7C+Backend+Engineer;Fullstack+Capabilities+(Python+%2F+Java);End-to-End+AI+Solutions" alt="Typing SVG" />
 </p>
 
 ---
@@ -11,23 +11,21 @@ Ingeniero Informático enfocado en **Inteligencia Artificial, Ciencia de Datos y
 
 - 🤖 **ML Ops:** Pipelines de Visión + NLP con **Vertex AI (Gemini)**.
 - 📊 **Data Science:** Especialista en EDA, regresión lineal y validación K-fold.
-- 🛠️ **Backend:** Desarrollo de APIs robustas con **FastAPI** y **Django**.
+- 🛠️ **Desarrollo Multilenguaje:** Arquitecturas robustas en **Python**, integraciones con **Java** y entornos dinámicos en **JavaScript**.
 
 ---
 
 ### 🚀 Skill Proficiency (Librerías & Frameworks)
-*Basado en experiencia en proyectos y formación técnica.*
 
 **IA & Data Science**
 - **Scikit-Learn** ----------------------- 90% `||||||||||||||||||||`
 - **Pandas** ----------------------------- 85% `||||||||||||||||||` 
 - **NumPy** ------------------------------ 80% `||||||||||||||||`
-- **Matplotlib** ------------------------- 75% `|||||||||||||||`
 
-**Backend & Cloud**
-- **FastAPI** ---------------------------- 88% `||||||||||||||||||`
-- **Django** ----------------------------- 70% `||||||||||||||`
-- **Airflow** ---------------------------- 65% `|||||||||||||` 
+**Backend & Web**
+- **FastAPI / Django** ------------------ 88% `||||||||||||||||||`
+- **Java (Spring Boot)** ---------------- 65% `|||||||||||||`
+- **JavaScript (Node.js)** -------------- 60% `||||||||||||`
 
 ---
 
@@ -42,14 +40,16 @@ Ingeniero Informático enfocado en **Inteligencia Artificial, Ciencia de Datos y
 </p>
 
 <p align="center">
-<img width="98%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oscardbocanegra&layout=compact&theme=tokyonight&hide_border=true&langs_count=2" />
+<img width="98%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oscardbocanegra&layout=compact&theme=tokyonight&hide_border=true&langs_count=4&hide=c,cpp,cython,html" />
 </p>
 
 ---
 
-### 💼 Experiencia Destacada
-* **Data & ML Engineer @ ShapYA:** Pipeline Visión+NLP con Vertex AI para descripción de platos.
-* **Modelo de Costos de Seguro:** Análisis predictivo con reporte de métricas $MAE/R^{2}$.
+### 🛠️ Core Languages
+* **Python** 🔵 (Dominio Principal)
+* **Jupyter Notebook** 🟠 (Análisis de Datos)
+* **Java** 🟤 (Arquitectura Backend)
+* **JavaScript** 🟡 (Interactividad y Web)
 
 ---
 
